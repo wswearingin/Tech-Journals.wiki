@@ -1,0 +1,1 @@
+In this lab we performed passive reconnaissance against an organization of our choosing. We used the tools Metagoofil and theHarvester to gather information about their domain and any publicly available documents. We also performed OSINT against individuals at the organization.
