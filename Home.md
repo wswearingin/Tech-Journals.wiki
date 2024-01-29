@@ -1,1 +1,3 @@
-Test Home
+# Welcome to my Tech Journal!
+### Course
+**[SEC-335](https://github.com/wswearingin/Tech-Journals/wiki/SEC%E2%80%90335)**
