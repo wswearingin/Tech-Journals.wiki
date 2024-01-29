@@ -1,3 +1,4 @@
+# Passive Recon
 Performing reconnaissance without directly interacting with the subject.
 
 ## Methodology
@@ -9,4 +10,12 @@ Performing reconnaissance without directly interacting with the subject.
 * #### Metagoofil
     Searches Google for specified filetypes tied to a domain and downloads results.
 
+# Active Recon
+Performing reconnaissance using direct interactions with the subject.
 
+## Methodology
+1. Enumerate Endpoints
+2. Enumerate Ports
+3. Enumerate Services
+
+### Tools:
