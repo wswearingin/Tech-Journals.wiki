@@ -1,3 +1,8 @@
+### Description
+[Manual](https://linux.die.net/man/1/nmap)<br>
+
+Nmap is a network scanning utility that can be used during reconnaissance to discover hosts and services.<br>
+
 ### Syntax:
 `nmap [ <Scan Type> ...] [ <Options> ] { <target specification> } `
 
