@@ -1,3 +1,13 @@
 Courses<br>
-[SEC-335](https://github.com/wswearingin/Tech-Journals/wiki/SEC%E2%80%90335)<br>
-[SYS-265](https://github.com/wswearingin/Tech-Journals/wiki/SYS%E2%80%90265)
+
+
+
+<details>
+<summary><b>SEC-335</b><br></summary>
+SEC-335 Dropdown
+</details>
+
+<details>
+<summary><b>SYS-265</b><br></summary>
+SYS-265 Dropdown
+</details>
