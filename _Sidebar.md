@@ -4,7 +4,8 @@ Courses<br>
 
 <details open=true>
 <summary><a href="https://github.com/wswearingin/Tech-Journals/wiki/SEC%E2%80%90335"><b>SEC-335</b></a><br></summary>
-SEC-335 Dropdown
+<a href="https://github.com/wswearingin/Tech-Journals/wiki/Activity-1.2-Passive-Recon-Group-Activity">Activity 1.2</a>
+
 </details>
 
 <details open=true>
